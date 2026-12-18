@@ -1,0 +1,17 @@
+{
+  "name": "sal-mutual-action-plan-closing",
+  "displayName": "Using Mutual Action Plans (MAPs) to Keep Complex Deals on Track (Sử dụng Kế hoạch hành động chung (MAP) giữ thương vụ phức tạp đúng tiến độ)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-mutual-action-plan-closing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Using Mutual Action Plans (MAPs) to Keep Complex Deals on Track | Sử dụng Kế hoạch hành động chung (MAP) giữ thương vụ phức tạp đúng tiến độ - Thiết lập Kế hoạch hành động chung (MAP)",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-mutual-action-plan-closing (Sử dụng Kế hoạch hành động chung (MAP) giữ thương vụ phức tạp đúng tiến độ) to my current task",
+    "Validate inputs and checklist for sal-mutual-action-plan-closing"
+  ]
+}
